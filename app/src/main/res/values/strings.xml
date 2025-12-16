@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Vote</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+
+
+    <string name="menu_home">Home</string>
+    <string name="menu_add">Add Candidates</string>
+    <string name="menu_register">Register Voters</string>
+    <string name="menu_signinasvoter">Sign in as voter</string>
+    <string name="menu_signout">Sign Out</string>
+</resources>

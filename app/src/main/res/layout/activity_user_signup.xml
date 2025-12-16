@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".UserSignup">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <TextView
+            android:id="@+id/txtsignup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/white"
+            android:background="@color/black"
+            android:text="SIGN UP"
+            android:textAlignment="center"
+            android:textSize="50sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtentervotername91"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/txtsignup"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="50dp"
+            android:paddingRight="140dp"
+            android:text="Enter Full Name"
+            android:textSize="25sp"
+            android:textStyle="bold" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/votername91"
+            android:layout_width="318dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/txtentervotername91"
+            app:startIconDrawable="@drawable/iconsperson"
+            android:layout_marginTop="5dp"
+            android:layout_centerHorizontal="true"
+            android:textSize="25sp"
+            android:hint="Voter Name"
+            app:helperText="Required*"
+            app:helperTextEnabled="true"
+            app:helperTextTextColor="#F44336">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/voternameedt91"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textPersonName"
+                android:background="@drawable/borderround"/>
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+
+
+        <TextView
+            android:id="@+id/txtentervoternumber91"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/votername91"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="10dp"
+            android:paddingRight="90dp"
+            android:text="Enter Phone Number"
+            android:textSize="25sp"
+            android:textStyle="bold" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/voternumber91"
+            android:layout_width="318dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/txtentervoternumber91"
+            app:startIconDrawable="@drawable/iconsphone"
+            app:helperText="Required*"
+            app:helperTextTextColor="#F44336"
+            app:counterEnabled="true"
+            app:counterMaxLength="11"
+            app:endIconMode="clear_text"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="5dp"
+            android:textSize="25sp"
+            android:hint="Voter number">
+
+            <com.google.android.material.textfield.TextInputEditText
+
+                android:id="@+id/entervoternumberedt91"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:maxLength="11"
+                android:inputType="number"
+                android:background="@drawable/borderround"/>
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <TextView
+            android:id="@+id/txtentervoteremail91"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/voternumber91"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="10dp"
+            android:paddingRight="195dp"
+            android:text="Enter Email"
+            android:textSize="25sp"
+            android:textStyle="bold" />
+
+        <com.google.android.material.textfield.TextInputLayout
+
+            android:id="@+id/voteremail91"
+            android:layout_width="318dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/txtentervoteremail91"
+            app:startIconDrawable="@drawable/iconsmail"
+            android:layout_marginTop="5dp"
+            android:layout_centerHorizontal="true"
+            android:textSize="25sp"
+            android:hint="Voter Email">
+
+            <com.google.android.material.textfield.TextInputEditText
+
+                android:id="@+id/voteremailedt91"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textEmailAddress"
+                android:background="@drawable/borderround"/>
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/registerten91"
+            android:layout_width="318dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/voteremail91"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="30dp"
+            android:layout_marginBottom="20dp"
+            android:background="@color/teal_200"
+            android:padding="20dp"
+            android:text="SIGN UP"
+            android:textSize="25sp"
+            android:textStyle="bold" />
+
+        <ProgressBar
+            android:id="@+id/progressBar91"
+            style="?android:attr/progressBarStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:visibility="invisible" />
+
+        <Button
+            android:id="@+id/loginhereuser"
+            style="@style/Widget.AppCompat.Button.Borderless"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/registerten91"
+            android:layout_marginTop="35dp"
+            android:layout_centerHorizontal="true"
+            android:text="Here"
+            android:textColor="#673AB7"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <Button
+            style="@style/Widget.AppCompat.Button.Borderless"
+            android:id="@+id/txtsignin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/registerten91"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="10dp"
+            android:textAllCaps="false"
+            android:text="Already registered sign in"
+            android:textColor="@color/black"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+    </RelativeLayout>
+
+
+</ScrollView>

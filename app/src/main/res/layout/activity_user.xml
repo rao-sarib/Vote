@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".UserActivity"
+    android:background="#FF9800">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+
+
+        <ImageView
+            android:id="@+id/img9"
+            android:layout_width="300dp"
+            android:layout_height="250dp"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="10dp"
+            android:contentDescription="@string/menu_home"
+            android:src="@drawable/ic_pictogramsverify" />
+
+
+        <ImageButton
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/imgbutuser"
+            android:src="@drawable/iconsback"
+            android:background="#FF9800"
+            android:layout_marginTop="5dp"/>
+
+        <TextView
+            android:id="@+id/txtverifyyour"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/img9"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="5dp"
+            android:text="SIGN IN"
+            android:textColor="#9C27B0"
+            android:textSize="25sp"
+            android:textStyle="bold" />
+<!--
+        <TextView
+            android:id="@+id/beforevoting"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/txtverifyyour"
+            android:layout_centerHorizontal="true"
+            android:text="Before Voting"
+            android:textColor="#9C27B0"
+            android:textSize="25sp"
+            android:textStyle="bold" />
+
+            -->
+
+        <TextView
+            android:id="@+id/txtentervoternameuser"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/voteriduser"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="10dp"
+            android:paddingRight="120dp"
+            android:text="Enter Voter Name"
+            android:textSize="25sp"
+            android:textStyle="bold" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/voternameuser"
+            android:layout_width="318dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/txtentervoternameuser"
+            android:layout_centerHorizontal="true"
+            android:hint="Voter Name"
+            android:textSize="25sp"
+            app:helperText="Required*"
+            app:helperTextEnabled="true"
+            app:helperTextTextColor="#673AB7"
+            app:startIconDrawable="@drawable/iconsperson">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/voternameedtuser"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/borderround"
+                android:inputType="textPersonName" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+
+        <TextView
+            android:id="@+id/txtentervoteriduser"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/txtverifyyour"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="30dp"
+            android:paddingRight="85dp"
+            android:text="Enter Phone Number"
+            android:textSize="25sp"
+            android:textStyle="bold" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/voteriduser"
+            android:layout_width="318dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/txtentervoteriduser"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="5dp"
+            android:hint="Phone Number"
+            android:textSize="25sp"
+            app:counterEnabled="true"
+            app:counterMaxLength="11"
+            app:endIconMode="clear_text"
+            app:helperText="Required*"
+            app:helperTextTextColor="#673AB7"
+            app:startIconDrawable="@drawable/iconsphone">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/voteridedtuser"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/borderround"
+                android:inputType="number"
+                android:maxLength="11" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/verify"
+            android:layout_width="318dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/voternameuser"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="20dp"
+            android:background="@color/teal_200"
+            android:padding="20dp"
+            android:text="VERIFY"
+            android:textSize="25sp"
+            android:textStyle="bold" />
+
+        <ProgressBar
+            android:id="@+id/progressBaruser"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:visibility="invisible"/>
+
+
+        <Button
+            android:id="@+id/signuphereuser"
+            style="@style/Widget.AppCompat.Button.Borderless"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/verify"
+            android:layout_alignParentBottom="true"
+            android:layout_centerHorizontal="true"
+            android:layout_marginBottom="1dp"
+            android:text="New user signup Here"
+            android:textColor="#3F51B5"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+<!--android:layout_marginTop="50dp"-->
+
+
+    </RelativeLayout>
+
+</ScrollView>

@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".AdminRegestration">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <TextView
+            android:id="@+id/txtadminregestration"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:textColor="@color/white"
+            android:background="@color/black"
+            android:text="Admin Registeration"
+            android:textAlignment="center"
+            android:textSize="40sp"
+            android:textStyle="bold" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/adminname"
+            android:layout_width="318dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/txtadminregestration"
+            app:startIconDrawable="@drawable/iconsperson"
+            android:layout_marginTop="50dp"
+            android:layout_centerHorizontal="true"
+            android:textSize="25sp"
+            android:hint="Enter Your Name"
+            app:helperText="Required*"
+            app:helperTextEnabled="true"
+            app:helperTextTextColor="#F44336">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/adminnameedt"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textPersonName"
+                android:background="@drawable/borderround"/>
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/adminnumber"
+            android:layout_width="318dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/adminname"
+            app:startIconDrawable="@drawable/iconsphone"
+            app:helperText="Required*"
+            app:helperTextTextColor="#F44336"
+            app:counterEnabled="true"
+            app:counterMaxLength="11"
+            app:endIconMode="clear_text"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="10dp"
+            android:textSize="25sp"
+            android:hint="Enter Your Number">
+
+            <com.google.android.material.textfield.TextInputEditText
+
+                android:id="@+id/adminnumberedt"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:maxLength="11"
+                android:inputType="number"
+                android:background="@drawable/borderround"/>
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+
+            android:id="@+id/adminemail"
+            android:layout_width="318dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/adminnumber"
+            app:startIconDrawable="@drawable/iconsmail"
+            android:layout_marginTop="10dp"
+            android:layout_centerHorizontal="true"
+            android:textSize="25sp"
+            android:hint="Enter Your Email">
+
+            <com.google.android.material.textfield.TextInputEditText
+
+                android:id="@+id/adminemailedt"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textEmailAddress"
+                android:background="@drawable/borderround"/>
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+
+            android:id="@+id/adminpassword"
+            android:layout_width="318dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/adminemail"
+            app:startIconDrawable="@drawable/iconsphone"
+            android:layout_marginTop="30dp"
+            android:layout_centerHorizontal="true"
+            app:passwordToggleEnabled="true"
+            android:textSize="25sp"
+            android:hint="Enter Password"
+            app:helperText="Required*"
+            app:helperTextTextColor="#F44336"
+            app:counterEnabled="true">
+
+            <com.google.android.material.textfield.TextInputEditText
+
+                android:id="@+id/adminpasswordedt"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textPassword"
+                android:background="@drawable/borderround"/>
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+
+        <com.google.android.material.textfield.TextInputLayout
+
+            android:id="@+id/adminrepassword"
+            android:layout_width="318dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/adminpassword"
+            app:startIconDrawable="@drawable/iconsphone"
+            android:layout_marginTop="10dp"
+            android:layout_centerHorizontal="true"
+            app:passwordToggleEnabled="true"
+            android:textSize="25sp"
+            android:hint="Re-Enter Password"
+            app:helperText="Required*"
+            app:helperTextTextColor="#F44336"
+            app:counterEnabled="true">
+
+            <com.google.android.material.textfield.TextInputEditText
+
+                android:id="@+id/adminrepasswordedt"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textPassword"
+                android:background="@drawable/borderround"/>
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/adminbtnregister"
+            android:layout_width="318dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/adminrepassword"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="30dp"
+            android:layout_marginBottom="30dp"
+            android:background="@color/teal_200"
+            android:padding="20dp"
+            android:text="REGISTER"
+            android:textSize="25sp"
+            android:textStyle="bold" />
+
+
+        <Button
+            android:id="@+id/adminsignin"
+            style="@style/Widget.AppCompat.Button.Borderless"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/adminbtnregister"
+            android:layout_marginTop="35dp"
+            android:layout_centerHorizontal="true"
+            android:text="Here"
+            android:textColor="#673AB7"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <Button
+            style="@style/Widget.AppCompat.Button.Borderless"
+            android:id="@+id/txtadminsignin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/adminbtnregister"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="10dp"
+            android:textAllCaps="false"
+            android:text="Already registered sign in"
+            android:textColor="@color/black"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <ProgressBar
+            android:id="@+id/pbar101"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:visibility="invisible"/>
+
+
+
+
+    </RelativeLayout>
+
+</ScrollView>

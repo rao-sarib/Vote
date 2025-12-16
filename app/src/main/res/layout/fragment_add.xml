@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#03A9F4">
+<RelativeLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/txtaddcandidate"
+        android:text="Add Candidates"
+        android:textAlignment="center"
+        android:textSize="50sp"
+        android:textStyle="bold"
+        android:background="@color/teal_200"/>
+
+
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cardview1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:layout_below="@id/txtaddcandidate"
+        android:layout_centerHorizontal="true"
+        android:backgroundTint="#03A8F3"
+        android:background="@drawable/borderround">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/txtentercandidate1name"
+        android:text="Enter Candidate1 Name"
+        android:textSize="25sp"
+        android:layout_centerHorizontal="true"
+        android:paddingRight="60dp"
+        android:textStyle="bold"/>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="318dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/txtentercandidate1name"
+        android:layout_marginTop="10dp"
+        android:layout_centerHorizontal="true"
+        android:id="@+id/candidate1name"
+        android:textSize="25sp"
+        android:hint="Candidate1 Name">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/candidatenameedt"
+            android:inputType="textPersonName"
+            android:background="@drawable/borderround"/>
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <TextView
+        android:id="@+id/txtentercandidate1party"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/candidate1name"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp"
+        android:paddingRight="60dp"
+        android:text="Enter Candidate1 Party"
+        android:textSize="25sp"
+        android:textStyle="bold" />
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="318dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/txtentercandidate1party"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:id="@+id/pwd1"
+        android:textSize="25sp"
+        android:hint="Candidate1 Party">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/pwdedt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/borderround"
+            android:inputType="textPersonName" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+        </RelativeLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+
+
+
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cardview2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:layout_below="@id/cardview1"
+        android:layout_centerHorizontal="true"
+        android:backgroundTint="#03A8F3"
+        android:background="@drawable/borderround">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/txtentercandidatename2"
+        android:text="Enter Candidate2 Name"
+        android:textSize="25sp"
+        android:layout_centerHorizontal="true"
+        android:paddingRight="60dp"
+        android:textStyle="bold"/>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="318dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/txtentercandidatename2"
+        android:layout_marginTop="10dp"
+        android:layout_centerHorizontal="true"
+        android:id="@+id/candidatename2"
+        android:textSize="25sp"
+        android:hint="Candidate2 Name">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/candidatenameedt2"
+            android:inputType="textPersonName"
+            android:background="@drawable/borderround"/>
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+
+
+
+
+
+
+    <TextView
+        android:id="@+id/txtentercandidateparty2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/candidatename2"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp"
+        android:paddingRight="60dp"
+        android:text="Enter Candidate2 Party"
+        android:textSize="25sp"
+        android:textStyle="bold" />
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="318dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/txtentercandidateparty2"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:id="@+id/pwd2"
+        android:textSize="25sp"
+        android:hint="Candidate2 Party">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/pwdedt2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/borderround"
+            android:inputType="textPersonName" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    </RelativeLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+
+
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cardview3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:layout_below="@id/cardview2"
+        android:layout_centerHorizontal="true"
+        android:backgroundTint="#03A8F3"
+        android:background="@drawable/borderround">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/txtentercandidatename3"
+        android:text="Enter Candidate3 Name"
+        android:textSize="25sp"
+        android:layout_centerHorizontal="true"
+        android:paddingRight="60dp"
+        android:textStyle="bold"/>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="318dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/txtentercandidatename3"
+        android:layout_marginTop="10dp"
+        android:layout_centerHorizontal="true"
+        android:id="@+id/candidatename3"
+        android:textSize="25sp"
+        android:hint="Candidate3 Name">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/candidatenameedt3"
+            android:inputType="textPersonName"
+            android:background="@drawable/borderround"/>
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+
+
+
+
+
+
+    <TextView
+        android:id="@+id/txtentercandidateparty3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/candidatename3"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp"
+        android:paddingRight="60dp"
+        android:text="Enter Candidate3 Party"
+        android:textSize="25sp"
+        android:textStyle="bold" />
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="318dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/txtentercandidateparty3"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:id="@+id/pwd3"
+        android:textSize="25sp"
+        android:hint="Candidate3 Party">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/pwdedt3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/borderround"
+            android:inputType="textPersonName" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+    </RelativeLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnaddcandidates"
+        android:layout_width="218dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/cardview3"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="50dp"
+        android:padding="10dp"
+        android:text="ADD"
+        android:textSize="25sp"
+        android:textStyle="bold" />
+
+</RelativeLayout>
+
+</ScrollView>
